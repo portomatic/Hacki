@@ -18,7 +18,7 @@ concurrency:
 jobs:
   commit_check:
     name: Check commit
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     timeout-minutes: 30
     steps:
       - name: checkout all the submodules
